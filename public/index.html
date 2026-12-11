@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB Movement Control</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+  <div class="brand">PCB<span>MES</span></div>
+  <nav id="nav">
+    <div class="nav-h">Operations</div>
+    <a data-view="holds">Hold dashboard <b id="holdBadge" class="badge hide"></b></a>
+    <a data-view="track">Tracking</a>
+    <a data-view="wip">Boards / WIP</a>
+    <a data-view="events">Machine events</a>
+    <div class="nav-h">Setup</div>
+    <a data-view="mapping">Barcode mapping</a>
+    <a data-view="machines">Machines</a>
+    <a data-view="routes">Routes</a>
+    <a data-view="models">Models</a>
+    <a data-view="lines">Lines (running model)</a>
+    <div class="nav-h">Tools</div>
+    <a data-view="sim">Machine simulator &amp; API</a>
+    <div class="nav-h">Admin</div>
+    <a data-view="modify" class="modify-only hide">Modify results</a>
+    <a data-view="users" class="admin-only hide">Users &amp; privileges</a>
+  </nav>
+  <div id="userBox" class="userbox"></div>
+</aside>
+<main id="main"></main>
+
+<div id="modal" class="modal hide"><div class="modal-box" id="modalBox"></div></div>
+<div id="toasts"></div>
+<script src="app.js"></script>
+</body>
+</html>

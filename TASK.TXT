@@ -1,0 +1,29 @@
+AIM: CREATE A MOVEMENT CONTROL SYSTEM OF PCB PANEL AND PCBS
+
+technology used: POSTGRES, NODE JS EXPRESS, JAVASCRIPT, HTML, CSS.
+
+MAKE AN INTERFACE TO ADD MACHIENS, 
+make an interface to create routes(a path in which every node is a machine, its a sequesnce a prodct will follow)
+MAKE A INTERFACE TO add models of pcb panels  and assing a route to this models.
+
+a machiens will send data to server, {machien id ,line ,board_id(optional) barcode(optional),barcode array(optional), date_time, result(PASS/FAIL)}
+
+make an api to  handel maping of board id, unbarcode, barcode
+for a baord id there will be single unionbarocde, and  multiple pcb barocode.
+
+
+
+most important
+ all product of a model will strickly follow the route assigned to that model, a produc is only allow to move next stage if it has passed the current stage, 
+ if a model is not tested at a stage or fail at a stage, it will notallow to move next stage, it should be blocked, and only allow if the stage is tested again and  be 
+
+ all products  failed/not testeed a stage will be shown in a seperate dashboard, so that user can take necessary action, eitehr retest the product at a valid stage or maualy approve the movement to next stage
+
+
+ ## there should be a tracking feature , 
+ user can trck a produc with board id, union barcode, pcb barcode.
+
+ tracking if user provude boardid or unionbarcdeo then give him the s upto where its pcb have reached.
+ if user enter pdb barcode, then give him correcposnding baord id, and show all stages the pcb have moved till now in unionbarocde form or individual pcb form
+ 
+make proper web based gui to handel this trackig efficiently.
